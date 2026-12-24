@@ -28,10 +28,27 @@ flowchart TD
 ## How it is built to be trusted
 
 - **Evidence first.** Every factual line of a script rests on a statement from a page that was actually read. A figure that is not in the evidence cannot be spoken.
-- **Two gates.** A topic is graded before work begins and a film is graded before it can go out. Both need 90 out of 100, and one critical fault blocks a film whatever its average.
+- **Three gates.** A topic is graded before work begins, a film before it can go out, and an article before it is published. Topics and films need 90 out of 100. An article needs 95, given by two readers that did not write it. One serious fault blocks the work whatever its average.
 - **Published means confirmed.** A film counts as published only after the platform itself says so.
 - **Original pictures.** Characters, places and motion are drawn for the channel. They are representative and are not likenesses of real people.
+- **Nothing is made up.** What was not measured is shown as unknown. Search volumes, click prices and earnings are never guessed.
+- **It looks after itself.** A caretaker finds work that stopped, tries again a limited number of times, takes another way, and asks a person only for what no program may do.
 - **Honest labels.** Narration uses a synthetic voice, and the films say so.
+
+## How an article is made
+
+```mermaid
+flowchart LR
+    A[Finished film and its evidence] --> B[Questions readers ask]
+    B --> C[Plan]
+    C --> D[Sections, saved one by one]
+    D --> E[Checks of facts and wording]
+    E --> F{Two independent readers}
+    F -- below 95 --> D
+    F --> G[Published, then read back from the website]
+```
+
+Only a long film gets an article. A Short never does. A story whose evidence is too thin gets none.
 
 ## The five subjects
 
@@ -46,6 +63,10 @@ flowchart TD
 ## Built with
 
 Python, FastAPI, SQLAlchemy and SQLite for the engine. Plain JavaScript and Three.js for the control app. FFmpeg for finishing. Publishing uses only the official YouTube, Instagram and Blogger interfaces.
+
+## Where it stands
+
+Films go out on YouTube and Instagram. The website and its standing pages are open, and the first articles are being written. The system runs on one computer, without paid services.
 
 ## See the work
 
