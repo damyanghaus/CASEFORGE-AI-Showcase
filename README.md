@@ -30,7 +30,7 @@ flowchart TD
 - **Evidence first.** Every factual line of a script rests on a statement from a page that was actually read. A figure that is not in the evidence cannot be spoken.
 - **Three gates.** A topic is graded before work begins, a film before it can go out, and an article before it is published. Topics and films need 90 out of 100. An article needs 95, given by two readers that did not write it. One serious fault blocks the work whatever its average.
 - **Published means confirmed.** A film counts as published only after the platform itself says so.
-- **Original pictures.** Characters, places and motion are drawn for the channel. They are representative and are not likenesses of real people.
+- **Original pictures.** Characters, places and motion are drawn for the channel. Well-known people appear as original, stylised drawings; everybody else is invented anew for each film, and no two films share the same places, colours or line.
 - **Nothing is made up.** What was not measured is shown as unknown. Search volumes, click prices and earnings are never guessed.
 - **It looks after itself.** A caretaker finds work that stopped, tries again a limited number of times, takes another way, and asks a person only for what no program may do.
 - **Honest labels.** Narration uses a synthetic voice, and the films say so.
