@@ -11,7 +11,7 @@ This page describes the project. The source code is private.
 CASEFORGE AI takes a business story from the news to a finished film, and refuses the ones it cannot prove.
 
 ```mermaid
-flowchart LR
+flowchart TD
     A[News and public records] --> B{Topic gate}
     B -- too little evidence --> A
     B --> C[Research file]
